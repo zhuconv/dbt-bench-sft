@@ -1,0 +1,8 @@
+# transformers + peft loading (eval/load_peft.py). Versions used to train and verify the adapter.
+torch==2.10.0
+transformers==5.23.0
+peft==0.21.3
+accelerate==1.16.0
+safetensors==0.8.0
+# fast kernels for the linear-attention layers (used in training)
+flash-linear-attention==0.6.0

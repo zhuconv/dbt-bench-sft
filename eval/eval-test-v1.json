@@ -1,0 +1,182 @@
+{
+ "evaluation": "eval-test-v1 (2026-11-18)",
+ "scope": "7 of the 17 test-split tasks of split v3-s2-frozen-2026-11-17: the ones whose task packages were on the evaluation cluster",
+ "model": {
+  "base": "Qwen/Qwen3.6-35B-A3B",
+  "revision": "995ad96eacd98c81ed38be0c5b274b04031597b0",
+  "adapter": "this repo, vllm/ folder, applied by vLLM 0.19.0 at run time",
+  "served_names": {
+   "adapter": "qwen3.6-35b-a3b",
+   "base": "qwen3.6-35b-a3b-base"
+  }
+ },
+ "agent": {
+  "harness": "Harbor 0.25.0",
+  "agent": "Qwen Code 0.26.5"
+ },
+ "sampling": {
+  "temperature": 0.6,
+  "top_p": 0.95,
+  "top_k": 20,
+  "min_p": 0.0,
+  "presence_penalty": 0.0,
+  "repetition_penalty": 1.0
+ },
+ "protocol": {
+  "attempts_per_task": 8,
+  "harbor_concurrency_per_server": 1,
+  "max_num_seqs": 1,
+  "automatic_trial_retries": 0
+ },
+ "seeds": "base and adapter runs use the same seeds per batch; each batch is one task",
+ "hardware": "NVIDIA GB200 (aarch64), Apptainer task containers",
+ "score": "native = the task's own verifier (reward 1.0 counts as a success)",
+ "tasks": [
+  {
+   "task_key": "deb__dbt-customer-risk-scoring",
+   "task_version": "next-v1-d697558a8ed8882b",
+   "task_archive": {
+    "name": "deb__dbt-customer-risk-scoring--next-v1-d697558a8ed8882b.tar.gz",
+    "sha256": "416f88602e12b80c342e91a68acecb50858b713d610e09dcc6e4efd30b7a005b"
+   },
+   "image_sha256": "f9368e4ec8011ce93621ed07412e2590755f832fdeba27a1777f021183353b4c",
+   "native_successes": {
+    "base": 0,
+    "lora": 3,
+    "attempts": 8
+   },
+   "harbor_hub_jobs": {
+    "base": "https://hub.harborframework.com/jobs/6e60a65f-38e3-4880-9c50-092303bc8fc6",
+    "lora": "https://hub.harborframework.com/jobs/3b8be3c5-7410-4286-921c-d637c37fc8ec"
+   },
+   "blocked_by_dbt_package_install": false
+  },
+  {
+   "task_key": "deb__dbt-fix-email-attribution",
+   "task_version": "next-v1-f9ab74980d47b105",
+   "task_archive": {
+    "name": "deb__dbt-fix-email-attribution--next-v1-f9ab74980d47b105.tar.gz",
+    "sha256": "be32f887058dca1b4ec3fca5ce84998f4e11322f9132d0899953701eaf2f4e55"
+   },
+   "image_sha256": "f9368e4ec8011ce93621ed07412e2590755f832fdeba27a1777f021183353b4c",
+   "native_successes": {
+    "base": 2,
+    "lora": 2,
+    "attempts": 8
+   },
+   "harbor_hub_jobs": {
+    "base": "https://hub.harborframework.com/jobs/33da7418-c3ca-40eb-aca4-c46aef665133",
+    "lora": "https://hub.harborframework.com/jobs/dd7b2435-9b3c-4b37-ad7a-c9b7be834172"
+   },
+   "blocked_by_dbt_package_install": true
+  },
+  {
+   "task_key": "deb__dbt-fix-multi-touch-attribution",
+   "task_version": "next-v1-1ded6e655b7068c3",
+   "task_archive": {
+    "name": "deb__dbt-fix-multi-touch-attribution--next-v1-1ded6e655b7068c3.tar.gz",
+    "sha256": "2889618280885f62c1918d18fb0576ea4dddb26705f34a49bf1141bf6334e144"
+   },
+   "image_sha256": "f9368e4ec8011ce93621ed07412e2590755f832fdeba27a1777f021183353b4c",
+   "native_successes": {
+    "base": 0,
+    "lora": 0,
+    "attempts": 8
+   },
+   "harbor_hub_jobs": {
+    "base": "https://hub.harborframework.com/jobs/c971aaff-abf3-48db-adf9-438f2928eeb3",
+    "lora": "https://hub.harborframework.com/jobs/523e23e6-fc50-44d9-8bd7-3e2c447a82ae"
+   },
+   "blocked_by_dbt_package_install": true
+  },
+  {
+   "task_key": "spider2__marketo001",
+   "task_version": "next-v1-ed06c75894452733",
+   "task_archive": {
+    "name": "spider2__marketo001--next-v1-ed06c75894452733.tar.gz",
+    "sha256": "89bd8ce54404f5fac4e237db2ebb00b9574177cf15b26c7e32ff494f7f7b5da3"
+   },
+   "image_sha256": "7fa3a960a4e40e19db9069feb05e3a577b3229e2ddf6e7f8ca19be134df3fc44",
+   "native_successes": {
+    "base": 3,
+    "lora": 8,
+    "attempts": 8
+   },
+   "harbor_hub_jobs": {
+    "base": "https://hub.harborframework.com/jobs/76d0abea-8f8b-4418-aa1d-adcc7cdd6b22",
+    "lora": "https://hub.harborframework.com/jobs/a57ad74d-feee-45f4-8401-8f9ff054abf2"
+   },
+   "blocked_by_dbt_package_install": false
+  },
+  {
+   "task_key": "spider2__recharge002",
+   "task_version": "next-v1-1dcbcc26ec938769",
+   "task_archive": {
+    "name": "spider2__recharge002--next-v1-1dcbcc26ec938769.tar.gz",
+    "sha256": "80bac97f77cc709e945a5f2cf1cb9ae90ecc3b0d2b0ec7b6dfc106c1886522f1"
+   },
+   "image_sha256": "c179432c9531d6b777697c3e8822d4218b18766c01e9122432b0449fe0bc07b7",
+   "native_successes": {
+    "base": 0,
+    "lora": 0,
+    "attempts": 8
+   },
+   "harbor_hub_jobs": {
+    "base": "https://hub.harborframework.com/jobs/e7223018-4f20-40a3-a1a4-8df83fd110df",
+    "lora": "https://hub.harborframework.com/jobs/64f202dc-538a-4515-8f7e-cbcc4ff38e5a"
+   },
+   "blocked_by_dbt_package_install": false
+  },
+  {
+   "task_key": "spider2__shopify002",
+   "task_version": "next-v1-8c8ec4480d49b92c",
+   "task_archive": {
+    "name": "spider2__shopify002--next-v1-8c8ec4480d49b92c.tar.gz",
+    "sha256": "e1c8d128d942cadb9f584b3554442ece2977a571da807ce97777280e20bb22c3"
+   },
+   "image_sha256": "4711598516e2f82d1564f8fe3bdfb1925170fd12bacd77b4d26b8b2f33b64bda",
+   "native_successes": {
+    "base": 6,
+    "lora": 7,
+    "attempts": 8
+   },
+   "harbor_hub_jobs": {
+    "base": "https://hub.harborframework.com/jobs/69964f4d-768a-4088-b761-92f34fd8487b",
+    "lora": "https://hub.harborframework.com/jobs/c7509dcb-9985-40ae-8fb9-f9bbdd014e7a"
+   },
+   "blocked_by_dbt_package_install": false
+  },
+  {
+   "task_key": "spider2__tickit001",
+   "task_version": "next-v1-0688c568c564c858",
+   "task_archive": {
+    "name": "spider2__tickit001--next-v1-0688c568c564c858.tar.gz",
+    "sha256": "29c1290a80c11e9983ab2584e5c928d5f37e4d88b7f22899d6993c0fc5015e0a"
+   },
+   "image_sha256": "ac73c4171724ec49968e9af0370c21096751a8c732b072131b641d0b6211d9e7",
+   "native_successes": {
+    "base": 6,
+    "lora": 8,
+    "attempts": 8
+   },
+   "harbor_hub_jobs": {
+    "base": "https://hub.harborframework.com/jobs/b7f639e8-c0fc-4eb9-8b8e-0e9b2c67517e",
+    "lora": "https://hub.harborframework.com/jobs/2e37bf67-d363-4029-8e54-e05cf0d3642e"
+   },
+   "blocked_by_dbt_package_install": false
+  }
+ ],
+ "totals": {
+  "all_7_tasks": {
+   "base": 17,
+   "lora": 28,
+   "attempts": 56
+  },
+  "excluding_the_2_blocked_tasks": {
+   "base": 15,
+   "lora": 26,
+   "attempts": 40
+  }
+ },
+ "harbor_hub_access": "jobs are private to the Harbor Hub organization inf385t-llms-post-train"
+}

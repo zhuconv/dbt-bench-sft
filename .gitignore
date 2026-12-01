@@ -1,0 +1,10 @@
+# outputs of the pipeline
+work/
+runs/
+logs/
+base-tokenizer/
+lora/
+# python
+__pycache__/
+*.pyc
+.venv*/

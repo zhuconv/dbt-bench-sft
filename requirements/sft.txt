@@ -1,0 +1,6 @@
+# CPU-only: fetch the samples, render and tokenize them (sft/fetch_samples.py, sft/convert.py,
+# sft/check_spans.py). Same transformers/tokenizers as the training venv.
+transformers==5.23.0
+tokenizers==0.23.3
+jinja2==3.1.6
+huggingface-hub==2.4.0

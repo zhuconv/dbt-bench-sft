@@ -1,0 +1,18 @@
+# Top-level packages of the venv that trained lora-rs-v1 (installed by install_train_env.sh,
+# after torch==2.10.0+cu128 from the PyTorch cu128 index). The fully resolved set (aarch64,
+# Python 3.12.12) is train-freeze-aarch64.txt.
+transformers==5.23.0
+peft==0.21.3
+accelerate==1.16.0
+# Triton kernels for the 30 linear-attention (gated delta rule) layers; on Hopper (sm_90) the
+# backward pass of fla 0.6 also needs tilelang, see README.md
+flash-linear-attention==0.6.0
+# installed in the training venv; train.py does not import it
+liger-kernel==0.8.5
+tensorboard
+safetensors
+jinja2
+numpy
+einops
+ninja
+psutil

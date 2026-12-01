@@ -17,8 +17,7 @@ nothing here needs the cluster it ran on:
 - adapter [lanczos/Qwen3.6-35B-A3B-dbt-bench-LoRA](https://huggingface.co/lanczos/Qwen3.6-35B-A3B-dbt-bench-LoRA):
   the trained weights, with peft names (root) and vLLM names (`vllm/`).
 
-Both are private for now; you need to be granted access and to log in (`hf auth login` or
-`HF_TOKEN`). Neither weights nor data are stored here.
+Both are public; no login is needed. Neither weights nor data are stored here.
 
 ## Results
 
@@ -128,7 +127,6 @@ Clone this repository and run everything from its root. Steps 1–2 take a few m
 
 ```bash
 pip install -r requirements/sft.txt
-hf auth login                     # or export HF_TOKEN=...; the dataset is private for now
 python sft/fetch_samples.py -o work/samples.jsonl
 ```
 

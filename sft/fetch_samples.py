@@ -11,8 +11,6 @@ label fields the builder wrote (it ran with --label joint_after: label_field "jo
 the dataset's kept_label), drops the dataset-only fields, and writes the rows in the order of the
 lora-rs-v1 training file (train/lora-rs-v1/sample-order.txt). The order matters: train.py shuffles
 row indices with a fixed seed, so another order gives other batches.
-
-The dataset is private for now: log in (`hf auth login`) or set HF_TOKEN.
 """
 import argparse, collections, hashlib, json, os, sys
 

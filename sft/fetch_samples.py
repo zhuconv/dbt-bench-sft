@@ -89,6 +89,7 @@ def main():
         pos = {sid: i for i, sid in enumerate(order)}
         rows.sort(key=lambda r: pos[sample_id(r)])
         note = "training order"
+    os.makedirs(os.path.dirname(a.out) or ".", exist_ok=True)
     with open(a.out, "w") as f:
         for r in rows:
             f.write(json.dumps(r, ensure_ascii=False) + "\n")
